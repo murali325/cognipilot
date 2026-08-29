@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+package-lock.json
+
+# ROS 2 build, install, log directories
+**/build/
+**/install/
+**/log/
+
+# Zip files
+*.zip
+**/*.zip
+
+# Zephyr workspace files - keep only cerebri
+ws/.west/
+ws/zephyr/
+ws/modules/
